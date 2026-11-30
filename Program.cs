@@ -9,4 +9,3 @@ Console.WriteLine("Working on feature branch");
 System.Console.WriteLine("youswf     kfkfkkf");
 Console.WriteLine("Changed from GitHub");
 System.Console.WriteLine("jhbdfbj");
-Console.WriteLine("This change will be reverted");
