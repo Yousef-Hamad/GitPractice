@@ -1,0 +1,10 @@
+#.Net build folders
+bin/
+obj/
+#visual studio
+.vs/
+# Sensitive local settings
+appsettings.Local.json
+
+# Environment variables
+.env
